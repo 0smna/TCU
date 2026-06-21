@@ -29,8 +29,6 @@ namespace Inventarios.EF
         public virtual DbSet<Estado> Estado { get; set; }
         public virtual DbSet<Marca> Marca { get; set; }
         public virtual DbSet<ModoAdquisicion> ModoAdquisicion { get; set; }
-        public virtual DbSet<Observacion> Observacion { get; set; }
-        public virtual DbSet<Ubicacion> Ubicacion { get; set; }
         public virtual DbSet<Usuario> Usuario { get; set; }
     }
 }

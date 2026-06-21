@@ -10,52 +10,38 @@
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="NumeroIdentificacion" Type="nvarchar" MaxLength="20" />
-          <Property Name="Descripcion" Type="nvarchar" MaxLength="255" />
-          <Property Name="MarcaId" Type="int" />
+          <Property Name="NumeroIdentificacion" Type="int" Nullable="false" />
+          <Property Name="Descripcion" Type="nvarchar" MaxLength="255" Nullable="false" />
+          <Property Name="MarcaId" Type="int" Nullable="false" />
+          <Property Name="EstadoId" Type="int" Nullable="false" />
+          <Property Name="ModoAdquisicionId" Type="int" Nullable="false" />
           <Property Name="Modelo" Type="nvarchar" MaxLength="100" />
           <Property Name="Serie" Type="nvarchar" MaxLength="100" />
-          <Property Name="EstadoId" Type="int" />
-          <Property Name="UbicacionId" Type="int" />
-          <Property Name="ModoAdquisicionId" Type="int" />
+          <Property Name="Ubicacion" Type="nvarchar" MaxLength="200" />
+          <Property Name="Estacion" Type="nvarchar" MaxLength="100" />
+          <Property Name="Observacion" Type="nvarchar" MaxLength="500" />
           <Property Name="FechaRegistro" Type="date" />
-          <Property Name="ObservacionId" Type="int" />
         </EntityType>
         <EntityType Name="Estado">
           <Key>
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="Nombre" Type="nvarchar" MaxLength="50" />
+          <Property Name="Nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
         </EntityType>
         <EntityType Name="Marca">
           <Key>
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="Nombre" Type="nvarchar" MaxLength="100" />
+          <Property Name="Nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
         </EntityType>
         <EntityType Name="ModoAdquisicion">
           <Key>
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="Nombre" Type="nvarchar" MaxLength="100" />
-        </EntityType>
-        <EntityType Name="Observacion">
-          <Key>
-            <PropertyRef Name="Id" />
-          </Key>
-          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="Descripcion" Type="nvarchar" MaxLength="255" />
-          <Property Name="Fecha" Type="datetime" />
-        </EntityType>
-        <EntityType Name="Ubicacion">
-          <Key>
-            <PropertyRef Name="Id" />
-          </Key>
-          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="Descripcion" Type="nvarchar" MaxLength="150" />
+          <Property Name="Nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
         </EntityType>
         <EntityType Name="Usuario">
           <Key>
@@ -68,7 +54,7 @@
           <Property Name="FechaCreacion" Type="datetime" />
         </EntityType>
         <Association Name="FK__Bien__EstadoId__440B1D61">
-          <End Role="Estado" Type="Self.Estado" Multiplicity="0..1" />
+          <End Role="Estado" Type="Self.Estado" Multiplicity="1" />
           <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="Estado">
@@ -80,7 +66,7 @@
           </ReferentialConstraint>
         </Association>
         <Association Name="FK__Bien__MarcaId__4316F928">
-          <End Role="Marca" Type="Self.Marca" Multiplicity="0..1" />
+          <End Role="Marca" Type="Self.Marca" Multiplicity="1" />
           <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="Marca">
@@ -91,8 +77,8 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK__Bien__ModoAdquis__45F365D3">
-          <End Role="ModoAdquisicion" Type="Self.ModoAdquisicion" Multiplicity="0..1" />
+        <Association Name="FK__Bien__ModoAdquis__44FF419A">
+          <End Role="ModoAdquisicion" Type="Self.ModoAdquisicion" Multiplicity="1" />
           <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="ModoAdquisicion">
@@ -103,37 +89,11 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK__Bien__Observacio__46E78A0C">
-          <End Role="Observacion" Type="Self.Observacion" Multiplicity="0..1" />
-          <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
-          <ReferentialConstraint>
-            <Principal Role="Observacion">
-              <PropertyRef Name="Id" />
-            </Principal>
-            <Dependent Role="Bien">
-              <PropertyRef Name="ObservacionId" />
-            </Dependent>
-          </ReferentialConstraint>
-        </Association>
-        <Association Name="FK__Bien__UbicacionI__44FF419A">
-          <End Role="Ubicacion" Type="Self.Ubicacion" Multiplicity="0..1" />
-          <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
-          <ReferentialConstraint>
-            <Principal Role="Ubicacion">
-              <PropertyRef Name="Id" />
-            </Principal>
-            <Dependent Role="Bien">
-              <PropertyRef Name="UbicacionId" />
-            </Dependent>
-          </ReferentialConstraint>
-        </Association>
         <EntityContainer Name="InventarioDBModelStoreContainer">
           <EntitySet Name="Bien" EntityType="Self.Bien" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Estado" EntityType="Self.Estado" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Marca" EntityType="Self.Marca" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="ModoAdquisicion" EntityType="Self.ModoAdquisicion" Schema="dbo" store:Type="Tables" />
-          <EntitySet Name="Observacion" EntityType="Self.Observacion" Schema="dbo" store:Type="Tables" />
-          <EntitySet Name="Ubicacion" EntityType="Self.Ubicacion" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Usuario" EntityType="Self.Usuario" Schema="dbo" store:Type="Tables" />
           <AssociationSet Name="FK__Bien__EstadoId__440B1D61" Association="Self.FK__Bien__EstadoId__440B1D61">
             <End Role="Estado" EntitySet="Estado" />
@@ -143,16 +103,8 @@
             <End Role="Marca" EntitySet="Marca" />
             <End Role="Bien" EntitySet="Bien" />
           </AssociationSet>
-          <AssociationSet Name="FK__Bien__ModoAdquis__45F365D3" Association="Self.FK__Bien__ModoAdquis__45F365D3">
+          <AssociationSet Name="FK__Bien__ModoAdquis__44FF419A" Association="Self.FK__Bien__ModoAdquis__44FF419A">
             <End Role="ModoAdquisicion" EntitySet="ModoAdquisicion" />
-            <End Role="Bien" EntitySet="Bien" />
-          </AssociationSet>
-          <AssociationSet Name="FK__Bien__Observacio__46E78A0C" Association="Self.FK__Bien__Observacio__46E78A0C">
-            <End Role="Observacion" EntitySet="Observacion" />
-            <End Role="Bien" EntitySet="Bien" />
-          </AssociationSet>
-          <AssociationSet Name="FK__Bien__UbicacionI__44FF419A" Association="Self.FK__Bien__UbicacionI__44FF419A">
-            <End Role="Ubicacion" EntitySet="Ubicacion" />
             <End Role="Bien" EntitySet="Bien" />
           </AssociationSet>
         </EntityContainer>
@@ -166,28 +118,27 @@
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="NumeroIdentificacion" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
-          <Property Name="Descripcion" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
-          <Property Name="MarcaId" Type="Int32" />
+          <Property Name="NumeroIdentificacion" Type="Int32" Nullable="false" />
+          <Property Name="Descripcion" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="MarcaId" Type="Int32" Nullable="false" />
+          <Property Name="EstadoId" Type="Int32" Nullable="false" />
+          <Property Name="ModoAdquisicionId" Type="Int32" Nullable="false" />
           <Property Name="Modelo" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
           <Property Name="Serie" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
-          <Property Name="EstadoId" Type="Int32" />
-          <Property Name="UbicacionId" Type="Int32" />
-          <Property Name="ModoAdquisicionId" Type="Int32" />
+          <Property Name="Ubicacion" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="Estacion" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Observacion" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
           <Property Name="FechaRegistro" Type="DateTime" Precision="0" />
-          <Property Name="ObservacionId" Type="Int32" />
           <NavigationProperty Name="Estado" Relationship="Self.FK__Bien__EstadoId__440B1D61" FromRole="Bien" ToRole="Estado" />
           <NavigationProperty Name="Marca" Relationship="Self.FK__Bien__MarcaId__4316F928" FromRole="Bien" ToRole="Marca" />
-          <NavigationProperty Name="ModoAdquisicion" Relationship="Self.FK__Bien__ModoAdquis__45F365D3" FromRole="Bien" ToRole="ModoAdquisicion" />
-          <NavigationProperty Name="Observacion" Relationship="Self.FK__Bien__Observacio__46E78A0C" FromRole="Bien" ToRole="Observacion" />
-          <NavigationProperty Name="Ubicacion" Relationship="Self.FK__Bien__UbicacionI__44FF419A" FromRole="Bien" ToRole="Ubicacion" />
+          <NavigationProperty Name="ModoAdquisicion" Relationship="Self.FK__Bien__ModoAdquis__44FF419A" FromRole="Bien" ToRole="ModoAdquisicion" />
         </EntityType>
         <EntityType Name="Estado">
           <Key>
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="Nombre" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
           <NavigationProperty Name="Bien" Relationship="Self.FK__Bien__EstadoId__440B1D61" FromRole="Estado" ToRole="Bien" />
         </EntityType>
         <EntityType Name="Marca">
@@ -195,7 +146,7 @@
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
           <NavigationProperty Name="Bien" Relationship="Self.FK__Bien__MarcaId__4316F928" FromRole="Marca" ToRole="Bien" />
         </EntityType>
         <EntityType Name="ModoAdquisicion">
@@ -203,25 +154,8 @@
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
-          <NavigationProperty Name="Bien" Relationship="Self.FK__Bien__ModoAdquis__45F365D3" FromRole="ModoAdquisicion" ToRole="Bien" />
-        </EntityType>
-        <EntityType Name="Observacion">
-          <Key>
-            <PropertyRef Name="Id" />
-          </Key>
-          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="Descripcion" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
-          <Property Name="Fecha" Type="DateTime" Precision="3" />
-          <NavigationProperty Name="Bien" Relationship="Self.FK__Bien__Observacio__46E78A0C" FromRole="Observacion" ToRole="Bien" />
-        </EntityType>
-        <EntityType Name="Ubicacion">
-          <Key>
-            <PropertyRef Name="Id" />
-          </Key>
-          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="Descripcion" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
-          <NavigationProperty Name="Bien" Relationship="Self.FK__Bien__UbicacionI__44FF419A" FromRole="Ubicacion" ToRole="Bien" />
+          <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Bien" Relationship="Self.FK__Bien__ModoAdquis__44FF419A" FromRole="ModoAdquisicion" ToRole="Bien" />
         </EntityType>
         <EntityType Name="Usuario">
           <Key>
@@ -234,7 +168,7 @@
           <Property Name="FechaCreacion" Type="DateTime" Precision="3" />
         </EntityType>
         <Association Name="FK__Bien__EstadoId__440B1D61">
-          <End Role="Estado" Type="Self.Estado" Multiplicity="0..1" />
+          <End Role="Estado" Type="Self.Estado" Multiplicity="1" />
           <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="Estado">
@@ -246,7 +180,7 @@
           </ReferentialConstraint>
         </Association>
         <Association Name="FK__Bien__MarcaId__4316F928">
-          <End Role="Marca" Type="Self.Marca" Multiplicity="0..1" />
+          <End Role="Marca" Type="Self.Marca" Multiplicity="1" />
           <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="Marca">
@@ -257,8 +191,8 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK__Bien__ModoAdquis__45F365D3">
-          <End Role="ModoAdquisicion" Type="Self.ModoAdquisicion" Multiplicity="0..1" />
+        <Association Name="FK__Bien__ModoAdquis__44FF419A">
+          <End Role="ModoAdquisicion" Type="Self.ModoAdquisicion" Multiplicity="1" />
           <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
           <ReferentialConstraint>
             <Principal Role="ModoAdquisicion">
@@ -269,37 +203,11 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK__Bien__Observacio__46E78A0C">
-          <End Role="Observacion" Type="Self.Observacion" Multiplicity="0..1" />
-          <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
-          <ReferentialConstraint>
-            <Principal Role="Observacion">
-              <PropertyRef Name="Id" />
-            </Principal>
-            <Dependent Role="Bien">
-              <PropertyRef Name="ObservacionId" />
-            </Dependent>
-          </ReferentialConstraint>
-        </Association>
-        <Association Name="FK__Bien__UbicacionI__44FF419A">
-          <End Role="Ubicacion" Type="Self.Ubicacion" Multiplicity="0..1" />
-          <End Role="Bien" Type="Self.Bien" Multiplicity="*" />
-          <ReferentialConstraint>
-            <Principal Role="Ubicacion">
-              <PropertyRef Name="Id" />
-            </Principal>
-            <Dependent Role="Bien">
-              <PropertyRef Name="UbicacionId" />
-            </Dependent>
-          </ReferentialConstraint>
-        </Association>
         <EntityContainer Name="InventarioDBEntities" annotation:LazyLoadingEnabled="true">
           <EntitySet Name="Bien" EntityType="Self.Bien" />
           <EntitySet Name="Estado" EntityType="Self.Estado" />
           <EntitySet Name="Marca" EntityType="Self.Marca" />
           <EntitySet Name="ModoAdquisicion" EntityType="Self.ModoAdquisicion" />
-          <EntitySet Name="Observacion" EntityType="Self.Observacion" />
-          <EntitySet Name="Ubicacion" EntityType="Self.Ubicacion" />
           <EntitySet Name="Usuario" EntityType="Self.Usuario" />
           <AssociationSet Name="FK__Bien__EstadoId__440B1D61" Association="Self.FK__Bien__EstadoId__440B1D61">
             <End Role="Estado" EntitySet="Estado" />
@@ -309,16 +217,8 @@
             <End Role="Marca" EntitySet="Marca" />
             <End Role="Bien" EntitySet="Bien" />
           </AssociationSet>
-          <AssociationSet Name="FK__Bien__ModoAdquis__45F365D3" Association="Self.FK__Bien__ModoAdquis__45F365D3">
+          <AssociationSet Name="FK__Bien__ModoAdquis__44FF419A" Association="Self.FK__Bien__ModoAdquis__44FF419A">
             <End Role="ModoAdquisicion" EntitySet="ModoAdquisicion" />
-            <End Role="Bien" EntitySet="Bien" />
-          </AssociationSet>
-          <AssociationSet Name="FK__Bien__Observacio__46E78A0C" Association="Self.FK__Bien__Observacio__46E78A0C">
-            <End Role="Observacion" EntitySet="Observacion" />
-            <End Role="Bien" EntitySet="Bien" />
-          </AssociationSet>
-          <AssociationSet Name="FK__Bien__UbicacionI__44FF419A" Association="Self.FK__Bien__UbicacionI__44FF419A">
-            <End Role="Ubicacion" EntitySet="Ubicacion" />
             <End Role="Bien" EntitySet="Bien" />
           </AssociationSet>
         </EntityContainer>
@@ -335,13 +235,14 @@
                 <ScalarProperty Name="NumeroIdentificacion" ColumnName="NumeroIdentificacion" />
                 <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
                 <ScalarProperty Name="MarcaId" ColumnName="MarcaId" />
+                <ScalarProperty Name="EstadoId" ColumnName="EstadoId" />
+                <ScalarProperty Name="ModoAdquisicionId" ColumnName="ModoAdquisicionId" />
                 <ScalarProperty Name="Modelo" ColumnName="Modelo" />
                 <ScalarProperty Name="Serie" ColumnName="Serie" />
-                <ScalarProperty Name="EstadoId" ColumnName="EstadoId" />
-                <ScalarProperty Name="UbicacionId" ColumnName="UbicacionId" />
-                <ScalarProperty Name="ModoAdquisicionId" ColumnName="ModoAdquisicionId" />
+                <ScalarProperty Name="Ubicacion" ColumnName="Ubicacion" />
+                <ScalarProperty Name="Estacion" ColumnName="Estacion" />
+                <ScalarProperty Name="Observacion" ColumnName="Observacion" />
                 <ScalarProperty Name="FechaRegistro" ColumnName="FechaRegistro" />
-                <ScalarProperty Name="ObservacionId" ColumnName="ObservacionId" />
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>
@@ -366,23 +267,6 @@
               <MappingFragment StoreEntitySet="ModoAdquisicion">
                 <ScalarProperty Name="Id" ColumnName="Id" />
                 <ScalarProperty Name="Nombre" ColumnName="Nombre" />
-              </MappingFragment>
-            </EntityTypeMapping>
-          </EntitySetMapping>
-          <EntitySetMapping Name="Observacion">
-            <EntityTypeMapping TypeName="InventarioDBModel.Observacion">
-              <MappingFragment StoreEntitySet="Observacion">
-                <ScalarProperty Name="Id" ColumnName="Id" />
-                <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
-                <ScalarProperty Name="Fecha" ColumnName="Fecha" />
-              </MappingFragment>
-            </EntityTypeMapping>
-          </EntitySetMapping>
-          <EntitySetMapping Name="Ubicacion">
-            <EntityTypeMapping TypeName="InventarioDBModel.Ubicacion">
-              <MappingFragment StoreEntitySet="Ubicacion">
-                <ScalarProperty Name="Id" ColumnName="Id" />
-                <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>

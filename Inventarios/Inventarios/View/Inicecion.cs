@@ -1,4 +1,5 @@
 ﻿using Inventarios.EF;
+using Inventarios.View.admin;
 using System;
 using System.Linq;
 using System.Windows.Forms;
@@ -72,28 +73,19 @@ namespace Inventarios
                     var user = db.Usuario
                         .FirstOrDefault(u => u.NombreUsuario == usuario && u.PasswordHash == contrasena);
 
-                    if (user != null)
-                    {
-                        MessageBox.Show("Inicio exitoso ✅");
-
-                        if (user.Rol == "Admin")
-                        {
-                            // 🔥 BURASI DÜZELTİLDİ
-                            AdminForm admin = new AdminForm(user.NombreUsuario);
-                            admin.Show();
-                        }
-                        else
-                        {
-                            UsuarioForm userForm = new UsuarioForm(user.NombreUsuario);
-                            userForm.Show();
-                        }
-
-                        this.Hide();
-                    }
-                    else
+                    if (user == null)
                     {
                         MessageBox.Show("Usuario o contraseña incorrectos ❌");
+                        return;
                     }
+
+                    MessageBox.Show("Inicio exitoso ✅");
+
+                    // 🔥 DIRECT ADMIN PANEL (NEW ENTRY POINT)
+                    adminpanel panel = new adminpanel();
+                    panel.Show();
+
+                    this.Hide();
                 }
             }
             catch (Exception ex)

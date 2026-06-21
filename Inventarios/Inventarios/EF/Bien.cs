@@ -15,21 +15,20 @@ namespace Inventarios.EF
     public partial class Bien
     {
         public int Id { get; set; }
-        public string NumeroIdentificacion { get; set; }
+        public int NumeroIdentificacion { get; set; }
         public string Descripcion { get; set; }
-        public Nullable<int> MarcaId { get; set; }
+        public int MarcaId { get; set; }
+        public int EstadoId { get; set; }
+        public int ModoAdquisicionId { get; set; }
         public string Modelo { get; set; }
         public string Serie { get; set; }
-        public Nullable<int> EstadoId { get; set; }
-        public Nullable<int> UbicacionId { get; set; }
-        public Nullable<int> ModoAdquisicionId { get; set; }
+        public string Ubicacion { get; set; }
+        public string Estacion { get; set; }
+        public string Observacion { get; set; }
         public Nullable<System.DateTime> FechaRegistro { get; set; }
-        public Nullable<int> ObservacionId { get; set; }
     
         public virtual Estado Estado { get; set; }
         public virtual Marca Marca { get; set; }
         public virtual ModoAdquisicion ModoAdquisicion { get; set; }
-        public virtual Observacion Observacion { get; set; }
-        public virtual Ubicacion Ubicacion { get; set; }
     }
 }

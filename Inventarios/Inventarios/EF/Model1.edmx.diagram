@@ -4,19 +4,15 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="824191e83bd743d1ac808e6838e237d9" Name="Diagram1">
-        <EntityTypeShape EntityType="InventarioDBModel.Bien" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
-        <EntityTypeShape EntityType="InventarioDBModel.Estado" Width="1.5" PointX="0.75" PointY="2.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="InventarioDBModel.Marca" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="InventarioDBModel.ModoAdquisicion" Width="1.5" PointX="0.75" PointY="7.75" IsExpanded="true" />
-        <EntityTypeShape EntityType="InventarioDBModel.Observacion" Width="1.5" PointX="0.75" PointY="10.125" IsExpanded="true" />
-        <EntityTypeShape EntityType="InventarioDBModel.Ubicacion" Width="1.5" PointX="0.75" PointY="12.625" IsExpanded="true" />
-        <EntityTypeShape EntityType="InventarioDBModel.Usuario" Width="1.5" PointX="5.75" PointY="0.75" IsExpanded="true" />
+      <Diagram DiagramId="f1bd0ba6c6f041d390bfb06272c88bb1" Name="Diagram1">
+        <EntityTypeShape EntityType="InventarioDBModel.Bien" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="InventarioDBModel.Estado" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="InventarioDBModel.Marca" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="InventarioDBModel.ModoAdquisicion" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="InventarioDBModel.Usuario" Width="1.5" PointX="5.75" PointY="2.125" IsExpanded="true" />
         <AssociationConnector Association="InventarioDBModel.FK__Bien__EstadoId__440B1D61" ManuallyRouted="false" />
         <AssociationConnector Association="InventarioDBModel.FK__Bien__MarcaId__4316F928" ManuallyRouted="false" />
-        <AssociationConnector Association="InventarioDBModel.FK__Bien__ModoAdquis__45F365D3" ManuallyRouted="false" />
-        <AssociationConnector Association="InventarioDBModel.FK__Bien__Observacio__46E78A0C" ManuallyRouted="false" />
-        <AssociationConnector Association="InventarioDBModel.FK__Bien__UbicacionI__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="InventarioDBModel.FK__Bien__ModoAdquis__44FF419A" ManuallyRouted="false" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>

@@ -75,6 +75,7 @@
             this.ContrasennaText.Name = "ContrasennaText";
             this.ContrasennaText.Size = new System.Drawing.Size(127, 26);
             this.ContrasennaText.TabIndex = 3;
+            this.ContrasennaText.UseSystemPasswordChar = true;
             this.ContrasennaText.TextChanged += new System.EventHandler(this.ContrasennaText_TextChanged);
             // 
             // label1

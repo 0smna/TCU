@@ -8,13 +8,14 @@
           <ScalarProperty Name="NumeroIdentificacion" ColumnName="NumeroIdentificacion" />
           <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
           <ScalarProperty Name="MarcaId" ColumnName="MarcaId" />
+          <ScalarProperty Name="EstadoId" ColumnName="EstadoId" />
+          <ScalarProperty Name="ModoAdquisicionId" ColumnName="ModoAdquisicionId" />
           <ScalarProperty Name="Modelo" ColumnName="Modelo" />
           <ScalarProperty Name="Serie" ColumnName="Serie" />
-          <ScalarProperty Name="EstadoId" ColumnName="EstadoId" />
-          <ScalarProperty Name="UbicacionId" ColumnName="UbicacionId" />
-          <ScalarProperty Name="ModoAdquisicionId" ColumnName="ModoAdquisicionId" />
+          <ScalarProperty Name="Ubicacion" ColumnName="Ubicacion" />
+          <ScalarProperty Name="Estacion" ColumnName="Estacion" />
+          <ScalarProperty Name="Observacion" ColumnName="Observacion" />
           <ScalarProperty Name="FechaRegistro" ColumnName="FechaRegistro" />
-          <ScalarProperty Name="ObservacionId" ColumnName="ObservacionId" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
@@ -39,23 +40,6 @@
         <MappingFragment StoreEntitySet="ModoAdquisicion">
           <ScalarProperty Name="Id" ColumnName="Id" />
           <ScalarProperty Name="Nombre" ColumnName="Nombre" />
-        </MappingFragment>
-      </EntityTypeMapping>
-    </EntitySetMapping>
-    <EntitySetMapping Name="Observacion">
-      <EntityTypeMapping TypeName="InventarioDBModel.Observacion">
-        <MappingFragment StoreEntitySet="Observacion">
-          <ScalarProperty Name="Id" ColumnName="Id" />
-          <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
-          <ScalarProperty Name="Fecha" ColumnName="Fecha" />
-        </MappingFragment>
-      </EntityTypeMapping>
-    </EntitySetMapping>
-    <EntitySetMapping Name="Ubicacion">
-      <EntityTypeMapping TypeName="InventarioDBModel.Ubicacion">
-        <MappingFragment StoreEntitySet="Ubicacion">
-          <ScalarProperty Name="Id" ColumnName="Id" />
-          <ScalarProperty Name="Descripcion" ColumnName="Descripcion" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>

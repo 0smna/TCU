@@ -28,13 +28,16 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdminForm));
             this.panelinput = new System.Windows.Forms.Panel();
+            this.txtEstacion = new System.Windows.Forms.TextBox();
+            this.label12 = new System.Windows.Forms.Label();
+            this.txtUbicacion = new System.Windows.Forms.TextBox();
+            this.txtObservacion = new System.Windows.Forms.TextBox();
             this.Filtrobtn = new System.Windows.Forms.Button();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.combObservaciones = new System.Windows.Forms.ComboBox();
+            this.cmbFiltro = new System.Windows.Forms.ComboBox();
             this.dtpFecha = new System.Windows.Forms.DateTimePicker();
-            this.cmbUbicacion = new System.Windows.Forms.ComboBox();
             this.cmbMarca = new System.Windows.Forms.ComboBox();
             this.label10 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
@@ -60,18 +63,23 @@
             this.btnActualizar = new System.Windows.Forms.Button();
             this.btnAgregar = new System.Windows.Forms.Button();
             this.dgvBienes = new System.Windows.Forms.DataGridView();
+            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.panel2 = new System.Windows.Forms.Panel();
             this.panelinput.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvBienes)).BeginInit();
+            this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelinput
             // 
+            this.panelinput.Controls.Add(this.txtEstacion);
+            this.panelinput.Controls.Add(this.label12);
+            this.panelinput.Controls.Add(this.txtUbicacion);
+            this.panelinput.Controls.Add(this.txtObservacion);
             this.panelinput.Controls.Add(this.Filtrobtn);
-            this.panelinput.Controls.Add(this.comboBox1);
-            this.panelinput.Controls.Add(this.combObservaciones);
+            this.panelinput.Controls.Add(this.cmbFiltro);
             this.panelinput.Controls.Add(this.dtpFecha);
-            this.panelinput.Controls.Add(this.cmbUbicacion);
             this.panelinput.Controls.Add(this.cmbMarca);
             this.panelinput.Controls.Add(this.label10);
             this.panelinput.Controls.Add(this.label9);
@@ -89,39 +97,62 @@
             this.panelinput.Controls.Add(this.txtModelo);
             this.panelinput.Controls.Add(this.txtDescripcion);
             this.panelinput.Controls.Add(this.txtNumero);
-            this.panelinput.Location = new System.Drawing.Point(317, 82);
+            this.panelinput.Location = new System.Drawing.Point(196, 168);
             this.panelinput.Name = "panelinput";
             this.panelinput.Size = new System.Drawing.Size(1399, 304);
             this.panelinput.TabIndex = 0;
             this.panelinput.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
             // 
+            // txtEstacion
+            // 
+            this.txtEstacion.Location = new System.Drawing.Point(776, 213);
+            this.txtEstacion.Name = "txtEstacion";
+            this.txtEstacion.Size = new System.Drawing.Size(221, 26);
+            this.txtEstacion.TabIndex = 25;
+            this.txtEstacion.TextChanged += new System.EventHandler(this.txtEstacion_TextChanged);
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Location = new System.Drawing.Point(679, 216);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(75, 20);
+            this.label12.TabIndex = 24;
+            this.label12.Text = "Estacion:";
+            // 
+            // txtUbicacion
+            // 
+            this.txtUbicacion.Location = new System.Drawing.Point(776, 87);
+            this.txtUbicacion.Name = "txtUbicacion";
+            this.txtUbicacion.Size = new System.Drawing.Size(221, 26);
+            this.txtUbicacion.TabIndex = 23;
+            this.txtUbicacion.TextChanged += new System.EventHandler(this.txtUbicacion_TextChanged);
+            // 
+            // txtObservacion
+            // 
+            this.txtObservacion.Location = new System.Drawing.Point(248, 253);
+            this.txtObservacion.Name = "txtObservacion";
+            this.txtObservacion.Size = new System.Drawing.Size(284, 26);
+            this.txtObservacion.TabIndex = 22;
+            this.txtObservacion.TextChanged += new System.EventHandler(this.txtObservacion_TextChanged);
+            // 
             // Filtrobtn
             // 
-            this.Filtrobtn.Location = new System.Drawing.Point(1015, 228);
+            this.Filtrobtn.Location = new System.Drawing.Point(1017, 253);
             this.Filtrobtn.Name = "Filtrobtn";
             this.Filtrobtn.Size = new System.Drawing.Size(101, 28);
             this.Filtrobtn.TabIndex = 5;
             this.Filtrobtn.Text = "Filtro";
             this.Filtrobtn.UseVisualStyleBackColor = true;
-            this.Filtrobtn.Click += new System.EventHandler(this.Filtrobtn_Click);
             // 
-            // comboBox1
+            // cmbFiltro
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(776, 228);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(221, 28);
-            this.comboBox1.TabIndex = 21;
-            this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
-            // 
-            // combObservaciones
-            // 
-            this.combObservaciones.FormattingEnabled = true;
-            this.combObservaciones.Location = new System.Drawing.Point(248, 253);
-            this.combObservaciones.Name = "combObservaciones";
-            this.combObservaciones.Size = new System.Drawing.Size(284, 28);
-            this.combObservaciones.TabIndex = 20;
-            this.combObservaciones.SelectedIndexChanged += new System.EventHandler(this.combObservaciones_SelectedIndexChanged);
+            this.cmbFiltro.FormattingEnabled = true;
+            this.cmbFiltro.Location = new System.Drawing.Point(776, 253);
+            this.cmbFiltro.Name = "cmbFiltro";
+            this.cmbFiltro.Size = new System.Drawing.Size(221, 28);
+            this.cmbFiltro.TabIndex = 21;
+            this.cmbFiltro.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
             // 
             // dtpFecha
             // 
@@ -130,15 +161,6 @@
             this.dtpFecha.Size = new System.Drawing.Size(221, 26);
             this.dtpFecha.TabIndex = 19;
             this.dtpFecha.ValueChanged += new System.EventHandler(this.dtpFecha_ValueChanged);
-            // 
-            // cmbUbicacion
-            // 
-            this.cmbUbicacion.FormattingEnabled = true;
-            this.cmbUbicacion.Location = new System.Drawing.Point(776, 87);
-            this.cmbUbicacion.Name = "cmbUbicacion";
-            this.cmbUbicacion.Size = new System.Drawing.Size(221, 28);
-            this.cmbUbicacion.TabIndex = 18;
-            this.cmbUbicacion.SelectedIndexChanged += new System.EventHandler(this.cmbUbicacion_SelectedIndexChanged);
             // 
             // cmbMarca
             // 
@@ -297,7 +319,7 @@
             // label11
             // 
             this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(950, 39);
+            this.label11.Location = new System.Drawing.Point(752, 95);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(228, 20);
             this.label11.TabIndex = 1;
@@ -310,7 +332,7 @@
             this.panel1.Controls.Add(this.btnEliminar);
             this.panel1.Controls.Add(this.btnActualizar);
             this.panel1.Controls.Add(this.btnAgregar);
-            this.panel1.Location = new System.Drawing.Point(317, 413);
+            this.panel1.Location = new System.Drawing.Point(196, 478);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1399, 89);
             this.panel1.TabIndex = 2;
@@ -333,7 +355,6 @@
             this.btnLimpiar.TabIndex = 3;
             this.btnLimpiar.Text = "Limpiar";
             this.btnLimpiar.UseVisualStyleBackColor = true;
-            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
             // 
             // btnEliminar
             // 
@@ -370,24 +391,39 @@
             this.dgvBienes.AllowUserToAddRows = false;
             this.dgvBienes.AllowUserToDeleteRows = false;
             this.dgvBienes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvBienes.Location = new System.Drawing.Point(190, 530);
+            this.dgvBienes.Location = new System.Drawing.Point(66, 573);
             this.dgvBienes.Name = "dgvBienes";
             this.dgvBienes.ReadOnly = true;
             this.dgvBienes.RowHeadersWidth = 62;
             this.dgvBienes.RowTemplate.Height = 28;
-            this.dgvBienes.Size = new System.Drawing.Size(1582, 668);
+            this.dgvBienes.Size = new System.Drawing.Size(1744, 668);
             this.dgvBienes.TabIndex = 3;
             this.dgvBienes.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvBienes_CellClick);
+            this.dgvBienes.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvBienes_CellContentClick);
+            // 
+            // contextMenuStrip1
+            // 
+            this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.contextMenuStrip1.Name = "contextMenuStrip1";
+            this.contextMenuStrip1.Size = new System.Drawing.Size(61, 4);
+            // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.panelinput);
+            this.panel2.Controls.Add(this.label11);
+            this.panel2.Controls.Add(this.dgvBienes);
+            this.panel2.Controls.Add(this.panel1);
+            this.panel2.Location = new System.Drawing.Point(159, 55);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(1841, 1157);
+            this.panel2.TabIndex = 4;
             // 
             // AdminForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(144F, 144F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.ClientSize = new System.Drawing.Size(1898, 1024);
-            this.Controls.Add(this.dgvBienes);
-            this.Controls.Add(this.panel1);
-            this.Controls.Add(this.label11);
-            this.Controls.Add(this.panelinput);
+            this.ClientSize = new System.Drawing.Size(2012, 1197);
+            this.Controls.Add(this.panel2);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "AdminForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
@@ -397,8 +433,9 @@
             this.panelinput.PerformLayout();
             this.panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvBienes)).EndInit();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -419,7 +456,6 @@
         private System.Windows.Forms.ComboBox cmbEstado;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.DateTimePicker dtpFecha;
-        private System.Windows.Forms.ComboBox cmbUbicacion;
         private System.Windows.Forms.ComboBox cmbMarca;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label9;
@@ -433,7 +469,12 @@
         private System.Windows.Forms.DataGridView dgvBienes;
         private System.Windows.Forms.Button btnExcel;
         private System.Windows.Forms.Button Filtrobtn;
-        private System.Windows.Forms.ComboBox combObservaciones;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox cmbFiltro;
+        private System.Windows.Forms.TextBox txtObservacion;
+        private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
+        private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.TextBox txtUbicacion;
+        private System.Windows.Forms.TextBox txtEstacion;
+        private System.Windows.Forms.Panel panel2;
     }
 }
