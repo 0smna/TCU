@@ -5,8 +5,8 @@
       <PropertyRef Name="Id" />
     </Key>
     <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="NumeroIdentificacion" Type="Int32" Nullable="false" />
-    <Property Name="Descripcion" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="NumeroIdentificacion" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Descripcion" Type="String" MaxLength="1000" FixedLength="false" Unicode="true" Nullable="false" />
     <Property Name="MarcaId" Type="Int32" Nullable="false" />
     <Property Name="EstadoId" Type="Int32" Nullable="false" />
     <Property Name="ModoAdquisicionId" Type="Int32" Nullable="false" />

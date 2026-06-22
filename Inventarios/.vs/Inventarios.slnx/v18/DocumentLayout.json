@@ -3,30 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\view\\admin\\usuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\usuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
@@ -35,24 +11,63 @@
       "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\ef\\bien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\ef\\bien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\inicecion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\inicecion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\inicecion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\inicecion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|c:\\users\\karao\\onedrive\\masa\u00FCst\u00FC\\tcu\\ipec\\tcu\\inventarios\\inventarios\\ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
-      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\ef\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\karao\\AppData\\Local\\Temp\\.vsdbgsrc\\1a472c291f43b85b070c254e509889ff65e292ed0a526f5555d068aa5164a28b\\Number.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminagregar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminagregar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminagregar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminagregar.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminagregar.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\usuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\usuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|solutionrelative:inventarios\\view\\admin\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{264F5066-C73F-4AC1-96AB-5F60CBB77720}|Inventarios\\Inventarios.csproj|C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\inventarios\\view\\admin\\adminform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
@@ -69,12 +84,198 @@
           "SelectedChildIndex": 6,
           "Children": [
             {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Inicecion.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\Inicecion.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs",
+              "RelativeToolTip": "Inventarios\\View\\Inicecion.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAYwGwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T04:13:04.161Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\EF\\Model1.edmx",
+              "RelativeDocumentMoniker": "Inventarios\\EF\\Model1.edmx",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\EF\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Inventarios\\EF\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-06-22T19:26:43.389Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Inicecion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\Inicecion.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs [Design]",
+              "RelativeToolTip": "Inventarios\\View\\Inicecion.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T03:13:50.164Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs",
+              "RelativeToolTip": "Inventarios\\View\\admin\\AdminForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T03:29:16.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Adminagregar.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Adminagregar.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs",
+              "RelativeToolTip": "Inventarios\\View\\admin\\Adminagregar.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAtwG4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:55:41.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs [Design]",
+              "RelativeToolTip": "Inventarios\\View\\admin\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T21:41:07.944Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bien.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\EF\\Bien.cs",
+              "RelativeDocumentMoniker": "Inventarios\\EF\\Bien.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\EF\\Bien.cs",
+              "RelativeToolTip": "Inventarios\\EF\\Bien.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:27:16.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Usuarios.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs [Design]",
+              "RelativeToolTip": "Inventarios\\View\\admin\\Usuarios.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:41:27.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "adminpanel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\adminpanel.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\adminpanel.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\adminpanel.cs [Design]",
+              "RelativeToolTip": "Inventarios\\View\\admin\\adminpanel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:30:44.216Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Number.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\AppData\\Local\\Temp\\.vsdbgsrc\\1a472c291f43b85b070c254e509889ff65e292ed0a526f5555d068aa5164a28b\\Number.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1a472c291f43b85b070c254e509889ff65e292ed0a526f5555d068aa5164a28b\\Number.cs",
+              "ToolTip": "C:\\Users\\karao\\AppData\\Local\\Temp\\.vsdbgsrc\\1a472c291f43b85b070c254e509889ff65e292ed0a526f5555d068aa5164a28b\\Number.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\1a472c291f43b85b070c254e509889ff65e292ed0a526f5555d068aa5164a28b\\Number.cs",
+              "ViewState": "AgIAAN8CAAAAAAAAAAAmwOwCAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:51:09.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Adminagregar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Adminagregar.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs [Design]",
+              "RelativeToolTip": "Inventarios\\View\\admin\\Adminagregar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T20:35:34.622Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs",
+              "RelativeToolTip": "Inventarios\\View\\admin\\Usuarios.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwE4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:50:56.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Adminagregar.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.Designer.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Adminagregar.Designer.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.Designer.cs",
+              "RelativeToolTip": "Inventarios\\View\\admin\\Adminagregar.Designer.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAcwNoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:36:06.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Adminagregar.resx",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.resx",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Adminagregar.resx",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.resx",
+              "RelativeToolTip": "Inventarios\\View\\admin\\Adminagregar.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-06-22T17:36:15.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usuarios.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.Designer.cs",
+              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Usuarios.Designer.cs",
+              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.Designer.cs",
+              "RelativeToolTip": "Inventarios\\View\\admin\\Usuarios.Designer.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAMwFwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T21:51:58.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "adminpanel.cs",
               "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\adminpanel.cs",
               "RelativeDocumentMoniker": "Inventarios\\View\\admin\\adminpanel.cs",
@@ -87,94 +288,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "adminpanel.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\adminpanel.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\adminpanel.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\adminpanel.cs [Design]",
-              "RelativeToolTip": "Inventarios\\View\\admin\\adminpanel.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T20:30:44.216Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Usuarios.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.Designer.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Usuarios.Designer.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.Designer.cs",
-              "RelativeToolTip": "Inventarios\\View\\admin\\Usuarios.Designer.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAMwFwAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T21:51:58.53Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Usuarios.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Usuarios.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs [Design]",
-              "RelativeToolTip": "Inventarios\\View\\admin\\Usuarios.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T21:41:27.67Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Usuarios.cs",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Usuarios.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Usuarios.cs",
-              "RelativeToolTip": "Inventarios\\View\\admin\\Usuarios.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAcwE4AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T21:50:56.751Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Adminagregar.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Adminagregar.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs [Design]",
-              "RelativeToolTip": "Inventarios\\View\\admin\\Adminagregar.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T20:35:34.622Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AdminForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\AdminForm.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs [Design]",
-              "RelativeToolTip": "Inventarios\\View\\admin\\AdminForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-25T21:41:07.944Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AdminForm.cs",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\AdminForm.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.cs",
-              "RelativeToolTip": "Inventarios\\View\\admin\\AdminForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T03:29:16.48Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 16,
               "Title": "AdminForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.Designer.cs",
               "RelativeDocumentMoniker": "Inventarios\\View\\admin\\AdminForm.Designer.cs",
@@ -187,57 +301,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Inicecion.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\Inicecion.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs [Design]",
-              "RelativeToolTip": "Inventarios\\View\\Inicecion.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T03:13:50.164Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Adminagregar.cs",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\admin\\Adminagregar.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\Adminagregar.cs",
-              "RelativeToolTip": "Inventarios\\View\\admin\\Adminagregar.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T20:55:41.329Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Inicecion.cs",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs",
-              "RelativeDocumentMoniker": "Inventarios\\View\\Inicecion.cs",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\Inicecion.cs",
-              "RelativeToolTip": "Inventarios\\View\\Inicecion.cs",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAewGMAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T04:13:04.161Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Model1.edmx [Diagram1]",
-              "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\EF\\Model1.edmx",
-              "RelativeDocumentMoniker": "Inventarios\\EF\\Model1.edmx",
-              "ToolTip": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\EF\\Model1.edmx [Diagram1]",
-              "RelativeToolTip": "Inventarios\\EF\\Model1.edmx [Diagram1]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
-              "WhenOpened": "2026-06-21T20:16:34.256Z",
-              "EditorCaption": " [Diagram1]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "AdminForm.resx",
               "DocumentMoniker": "C:\\Users\\karao\\OneDrive\\Masa\u00FCst\u00FC\\TCU\\IPEC\\TCU\\Inventarios\\Inventarios\\View\\admin\\AdminForm.resx",
               "RelativeDocumentMoniker": "Inventarios\\View\\admin\\AdminForm.resx",

@@ -10,7 +10,11 @@ namespace Inventarios.View.admin
         public Adminagregar()
         {
             InitializeComponent();
-            CargarCombos();
+
+            if (!DesignMode)
+            {
+                CargarCombos();
+            }
         }
 
         // =========================

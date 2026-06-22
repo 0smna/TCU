@@ -45,7 +45,10 @@ C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\Inventarios\Inventarios\bin\Debug\Sy
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\Inventarios\Inventarios\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\Inventarios\Inventarios\obj\Debug\Inventarios.UsuarioForm.resources
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.csproj.AssemblyReference.cache
+C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.View.admin.Adminagregar.resources
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.AdminForm.resources
+C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.View.admin.adminpanel.resources
+C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.View.admin.Usuarios.resources
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.Inicecion.resources
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.Properties.Resources.resources
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.csproj.GenerateResource.cache
@@ -91,6 +94,3 @@ C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debu
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventar.5CC61553.Up2Date
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.exe
 C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.pdb
-C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.View.admin.adminpanel.resources
-C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.View.admin.Adminagregar.resources
-C:\Users\karao\OneDrive\Masaüstü\TCU\IPEC\TCU\Inventarios\Inventarios\obj\Debug\Inventarios.View.admin.Usuarios.resources

@@ -15,7 +15,7 @@ namespace Inventarios.EF
     public partial class Bien
     {
         public int Id { get; set; }
-        public int NumeroIdentificacion { get; set; }
+        public string NumeroIdentificacion { get; set; }
         public string Descripcion { get; set; }
         public int MarcaId { get; set; }
         public int EstadoId { get; set; }

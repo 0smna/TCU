@@ -144,6 +144,7 @@
             this.Filtrobtn.TabIndex = 5;
             this.Filtrobtn.Text = "Filtro";
             this.Filtrobtn.UseVisualStyleBackColor = true;
+            this.Filtrobtn.Click += new System.EventHandler(this.Filtrobtn_Click);
             // 
             // cmbFiltro
             // 
@@ -391,12 +392,12 @@
             this.dgvBienes.AllowUserToAddRows = false;
             this.dgvBienes.AllowUserToDeleteRows = false;
             this.dgvBienes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvBienes.Location = new System.Drawing.Point(66, 573);
+            this.dgvBienes.Location = new System.Drawing.Point(69, 573);
             this.dgvBienes.Name = "dgvBienes";
             this.dgvBienes.ReadOnly = true;
             this.dgvBienes.RowHeadersWidth = 62;
             this.dgvBienes.RowTemplate.Height = 28;
-            this.dgvBienes.Size = new System.Drawing.Size(1744, 668);
+            this.dgvBienes.Size = new System.Drawing.Size(1744, 557);
             this.dgvBienes.TabIndex = 3;
             this.dgvBienes.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvBienes_CellClick);
             this.dgvBienes.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvBienes_CellContentClick);

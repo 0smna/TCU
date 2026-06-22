@@ -10,8 +10,8 @@
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="NumeroIdentificacion" Type="int" Nullable="false" />
-          <Property Name="Descripcion" Type="nvarchar" MaxLength="255" Nullable="false" />
+          <Property Name="NumeroIdentificacion" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Descripcion" Type="nvarchar" MaxLength="1000" Nullable="false" />
           <Property Name="MarcaId" Type="int" Nullable="false" />
           <Property Name="EstadoId" Type="int" Nullable="false" />
           <Property Name="ModoAdquisicionId" Type="int" Nullable="false" />
@@ -118,8 +118,8 @@
             <PropertyRef Name="Id" />
           </Key>
           <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="NumeroIdentificacion" Type="Int32" Nullable="false" />
-          <Property Name="Descripcion" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="NumeroIdentificacion" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Descripcion" Type="String" MaxLength="1000" FixedLength="false" Unicode="true" Nullable="false" />
           <Property Name="MarcaId" Type="Int32" Nullable="false" />
           <Property Name="EstadoId" Type="Int32" Nullable="false" />
           <Property Name="ModoAdquisicionId" Type="Int32" Nullable="false" />
