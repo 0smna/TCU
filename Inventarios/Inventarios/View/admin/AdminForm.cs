@@ -12,6 +12,11 @@ namespace Inventarios
         int idSeleccionado = 0;
         string usuarioActual;
 
+        public AdminForm()
+        {
+            InitializeComponent();
+        }
+
         public AdminForm(string nombreUsuario)
         {
             InitializeComponent();
@@ -423,16 +428,58 @@ namespace Inventarios
                 dataRange.Style.Alignment.Vertical =
                     XLAlignmentVerticalValues.Center;
 
+                // Uzun metinleri hücre içinde satır kır
+                dataRange.Style.Alignment.WrapText = true;
+
+                // Satır yüksekliklerini otomatik ayarla
+                ws.Rows(headerRow + 1, fila - 1).AdjustToContents();
+
                 // =====================================================
                 // SÜTUN GENİŞLİKLERİ
                 // =====================================================
-                ws.Columns().AdjustToContents();
 
-                for (int i = 1; i <= visibles.Count; i++)
-                {
-                    if (ws.Column(i).Width < 15)
-                        ws.Column(i).Width = 15;
-                }
+                // NumeroIdentificacion
+                ws.Column(1).Width = 15;
+
+                // Descripcion
+                ws.Column(2).Width = 25;
+
+                // Marca
+                ws.Column(3).Width = 15;
+
+                // Estado
+                ws.Column(4).Width = 15;
+
+                // ModoAdquisicion
+                ws.Column(5).Width = 18;
+
+                // Modelo
+                ws.Column(6).Width = 15;
+
+                // Serie
+                ws.Column(7).Width = 15;
+
+                // Ubicacion
+                ws.Column(8).Width = 25;
+
+                // Estacion
+                ws.Column(9).Width = 15;
+
+                // Observacion
+                ws.Column(10).Width = 50;
+                ws.Column(10).Style.Alignment.WrapText = true;
+
+                // FechaRegistro
+                ws.Column(11).Width = 18;
+
+                // Satır yüksekliklerini otomatik ayarla
+                ws.Rows(headerRow + 1, fila - 1).AdjustToContents();
+
+
+                // =====================================================
+                // BAŞLIK SATIRINI SABİTLE
+                // =====================================================
+                ws.SheetView.FreezeRows(headerRow);
 
                 // =====================================================
                 // BAŞLIK SATIRINI SABİTLE
